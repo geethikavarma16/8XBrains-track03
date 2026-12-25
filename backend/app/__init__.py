@@ -1,0 +1,1 @@
+"""PennyWise FastAPI Backend Package."""

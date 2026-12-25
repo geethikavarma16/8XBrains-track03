@@ -1,0 +1,6 @@
+{
+  "name": "PennyWise",
+  "description": "An intelligent personal finance companion for Indian students, young adults, and salaried individuals — helping you spend safely, pause impulse purchases with bilingual Telugu-English AI guidance, catch recurring leaks, and grow your savings.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
